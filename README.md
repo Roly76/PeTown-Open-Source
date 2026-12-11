@@ -16,14 +16,22 @@ To run the local server, you will need to set up the environment and configure y
 4.  **Network:** Both your PC and your Android device must be connected to the **same Wi-Fi network**.
 5.  **USB Debugging:** Developer Mode and USB Debugging must be enabled on your Android device.
 
-### Step 1: Download the Assets (Google Drive)
+### Step 1: Download the Assets
 
-Due to GitHub file size limits, the required files are hosted on Google Drive:
-👉 **[Download Assets (Google Drive)](https://drive.google.com/drive/folders/14rbLtv2HZThJoRSqeS26wXMHkiGfixLk?usp=drive_link)**
+You have two options to get the required files:
 
-Inside the Google Drive folder, you will find two directories:
-*   📂 **`Setup/`**: **Download this folder if you just want to run the server.** It contains the essential `.py`, `.bat`, `.json`, and `.pb` files needed for the game to work.
-*   📂 **`01_Collection_Development/`**: This is the project's research archive. It contains older scripts, legacy command lists (`commands_509.json`), and network analysis tools used during the reverse engineering phase. You do **not** need this to play.
+**Option A (Easiest & Recommended):** Download the Release Bundle
+1. Go to the **[Releases page](https://github.com/Roly76/PeTown-Open-Source/releases)** of this repository.
+2. Download the latest `.zip` file (e.g., `Stub.zip`).
+3. Extract the contents into a folder on your PC. This folder already contains everything you need to run the server.
+
+**Option B: Download from Google Drive (For Developers & Full Archive)**
+Due to GitHub file size limits, the raw files and the development archive are hosted on Google Drive:
+👉 **[Download Assets (Google Drive)](https://drive.google.com/drive/folders/14rbLty2H7JhDksgeS26qXWnkigfixlk?usp=drive_link)**
+
+Inside the Google Drive folder, you will find:
+*   📂 **`Setup/`**: If you prefer to download the files manually instead of the `.zip` release.
+*   📂 **`01_Collection_Development/`**: The project's research archive. You do **not** need this to play.
 
 ### Step 2: PC Configuration
 
