@@ -1,4 +1,6 @@
 # PeTown-Open-Source
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/et5h9dKZd)
+[![GitHub Release](https://img.shields.io/badge/Release-v0.1.0--alpha-blue?style=for-the-badge)](https://github.com/Roly76/PeTown-Open-Source/releases)
 
 Local server emulator and reverse engineering project for the mobile game Pocketown. Features Python-based network protocol decoding (XOR/Protobuf), local HTTP server emulation, and automated packet injection for educational and research purposes.
 
